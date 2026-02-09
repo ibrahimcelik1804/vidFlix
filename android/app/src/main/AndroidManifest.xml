@@ -1,6 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.INTERNET" package="com.vidflix" />
+<uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
 
     <application
       android:name=".MainApplication"
@@ -22,6 +23,23 @@
             <action android:name="android.intent.action.MAIN" />
             <category android:name="android.intent.category.LAUNCHER" />
         </intent-filter>
+         <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                 <data  android:scheme="vidflix"   android:host="movie" />
+        </intent-filter>
+         <intent-filter android:autoVerify="false">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                 <data  android:scheme="http" />
+                 <data  android:scheme="htpps"    />
+                 <data    android:host="https://https://vidflix.com" />
+        </intent-filter>
       </activity>
+       <meta-data
+    android:name="delivery_metrics_exported_to_big_query_enabled"
+    android:value="false" />
     </application>
 </manifest>
