@@ -22,7 +22,10 @@ import {
 import { addNotificationDatabase } from '../../store/actions/notificationActions';
 import '@react-native-firebase/app';
 
+import { API_KEY } from '@env';
+
 const Home: React.FC = () => {
+
   const {
     populerMovies,
     loading,

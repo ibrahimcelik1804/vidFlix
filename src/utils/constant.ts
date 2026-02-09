@@ -1,9 +1,9 @@
 import { Dimensions } from 'react-native';
 import { Colors } from '../theme/Colors';
 import { SCREENS } from './router';
+import { API_KEY } from '@env';
 
-export const Api_Key =
-  'eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI0ZDdlYmZiMGFhMzA2ZmQyZDZkMGRmYzA3NGY1NGQ3YyIsIm5iZiI6MTcwOTk3ODIzMC44NDE5OTk4LCJzdWIiOiI2NWVjMzI3NjhjNDRiOTAxN2MwODQ4M2IiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.r1n5UkPrehFMnCfsssIvXwD7laLz_KaxpEv7DSCZjoY';
+export const Api_Key = API_KEY;
 
 export enum CATEGORIES {
   POPULER = 'Populer',

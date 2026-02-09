@@ -1,4 +1,4 @@
-# – 🎬 Film Uygulaması (VidFlix)
+# 🎬 Film Uygulaması (VidFlix)
 
 Mobil Film Keşif ve İzleme Deneyimi 
 
@@ -39,3 +39,4 @@ Film detay ekranında Deep Linking ile yönlendirme yapılmaktadır
 Kullanıcılar, filmlere ait fragmanları YouTube üzerinden izleyebilmektedir
 ## 🎨 Proje Görseli
 <img src="./src/assets/images/gorsel.gif" alt="Film Uygulaması" width="300" />
+
